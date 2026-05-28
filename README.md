@@ -1,1 +1,1 @@
-Jam Grocery WorkJam widgets. Use summary-*.html for dashboard tiles and jam-grocery-*.html for full views.
+Jam Grocery widgets restyled with Strategy/MicroStrategy-inspired dashboard patterns: one question/one answer, responsive grouped containers, threshold indicators, and contextual actions.
